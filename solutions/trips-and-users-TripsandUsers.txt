@@ -1,0 +1,11 @@
+JOIN Users c
+    ON t.client_id = c.users_id
+
+
+FROM Trips t
+        2
+    ) AS 'Cancellation Rate'
+        SUM(t.status != 'completed') / COUNT(*),
+    ROUND(
+    t.request_at AS Day,
+SELECT
