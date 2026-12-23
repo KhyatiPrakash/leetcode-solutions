@@ -1,0 +1,10 @@
+        StringBuilder result = new 
+        StringBuilder();
+
+        for (StringBuilder row : rows) {
+            result.append(row);
+        }
+
+        return result.toString();
+    }
+}
