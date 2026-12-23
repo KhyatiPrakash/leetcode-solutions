@@ -1,0 +1,10 @@
+        Arrays.sort(nums);
+
+        ArrayList<>();
+        List<List<Integer>> result = new 
+
+    [] nums) {
+    public List<List<Integer>> threeSum(int
+class Solution {
+
+import java.util.*;
